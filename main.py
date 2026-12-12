@@ -1,6 +1,13 @@
 """Entry for make.fun competition u-namduong-dev1809-the-houseplant-s-long-memory-8627eb47.
 
 Writes one passive-aggressive houseplant note line to /output/entry.txt (gate: 160 characters).
+
+Why this line: polite on the surface, cutting underneath. No rush
+is what people say when the rush already happened. Keeping the
+receipt from August gives the plant a long, specific memory.
+Photosynthesizing a grudge into a personality is the one image
+that could only belong to a houseplant. The note never explains
+itself and never raises its voice. That restraint is the sting.
 """
 import os
 
